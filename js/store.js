@@ -803,7 +803,7 @@
   }
   const arrivalTime = trip => stopTime(trip, 'gesco');
   // Capacité d'un trajet en kg : « places » = sacs de 50 kg, plafonnées par la charge utile réelle du véhicule.
-  const UNIT_KG = { sac: 50, carton: 20, cageot: 25 };
+  const UNIT_KG = { sac: 50, carton: 20, cageot: 25 };   // poids validés pour le pilote
   const TRIP_VEHICLES = ['van1t', 'truck3t', 'truck10t'];
   const payloadOf = v => (TK.vehicles && TK.vehicles.SPECS[v] ? TK.vehicles.SPECS[v].payloadKg : 0);
   const tripMaxKg = trip => Math.min(trip.capacity * UNIT_KG.sac, payloadOf(trip.vehicle) || Infinity);

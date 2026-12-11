@@ -120,14 +120,14 @@
   }
 
   // ---------- Contrôle de capacité (le même contrôle est refait par le serveur à chaque modification) ----------
-  // Dimensions moyennes des objets, en mètres (longueur, largeur, hauteur).
+  // Dimensions moyennes des objets, en mètres (longueur, largeur, hauteur), validées pour le pilote.
   const ITEM_DIMS = {
     box: [0.5, 0.4, 0.4], sack: [0.8, 0.5, 0.25], crate: [0.6, 0.4, 0.3], mattress: [1.9, 1.4, 0.25], bed: [2.0, 1.6, 0.3],
     fridge: [1.8, 0.7, 0.7], freezer: [1.2, 0.7, 0.9], washer: [0.85, 0.6, 0.6], sofa: [2.0, 0.9, 0.85], armchair: [0.9, 0.85, 0.85],
     tv: [1.3, 0.8, 0.15], wardrobe: [2.0, 1.8, 0.6], table: [1.6, 0.9, 0.75], chairs: [0.9, 0.5, 0.1], fan: [1.2, 0.4, 0.4],
     gas: [0.6, 0.35, 0.35], moto: [1.9, 1.1, 0.7], pallet: [1.2, 1.2, 0.8], cement: [0.6, 0.4, 0.12], rebar: [6.0, 0.05, 0.05], drinks: [0.4, 0.3, 0.3]
   };
-  // Règles par véhicule (pilote, à confirmer avec les chauffeurs) : places en cabine, distance maximale,
+  // Règles par véhicule (validées pour le pilote) : places en cabine, distance maximale,
   // hauteur utile d'une caisse ouverte (chargement dépassant des ridelles), taux de remplissage réaliste.
   const VEH_RULES = {
     tricycle: { maxPassengers: 1, maxKm: 25, openHeight: 1.0 },
